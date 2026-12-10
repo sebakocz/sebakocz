@@ -3,7 +3,7 @@
 developer, open-source contributor, and curious human being
 
 ### 💻 Coding
-currently contributing to the Obsidian plugin ecosystem and building own stuff
+currently contributing to the Obsidian plugin ecosystem and building own stuff — check out https://cardaplex.com/
 
 ### 📚 Reading & writing
 collecting ideas, connecting thoughts, and sharing selected notes in my digital garden
